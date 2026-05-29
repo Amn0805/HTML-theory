@@ -71,9 +71,7 @@
 | -------------------------------- | ----------------------------------------------------------------- |
 | Older version of HTML            | Latest version of HTML                                            |
 | Limited multimedia support       | Supports audio and video directly                                 |
-| Uses external plugins like Flash | No need for external plugins                                      |
 | Less semantic elements           | Introduced semantic tags like `<header>`, `<footer>`, `<section>` |
-| No built-in local storage        | Supports local storage and offline features                       |
 | Basic form controls              | Advanced form input types added                                   |
 
 ---
